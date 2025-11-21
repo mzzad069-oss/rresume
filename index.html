@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mahdi_zadmahmood</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0f1724; /* deep */
+      --bg2:#0b1220;
+      --accent:#d4af37; /* luxurious gold */
+      --muted:rgba(255,255,255,0.75);
+      --glass:rgba(255,255,255,0.06);
+      --card:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      --radius:18px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Vazirmatn',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;padding-top: 37px; padding-left: 8px;
+    padding-right: 8px; padding-bottom: 8px;background-repeat:no-repeat;background:radial-gradient(800px 400px at 10% 10%, rgba(212,175,55,0.07), transparent), linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--muted)}
+    .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:360px 1fr;gap:26px;align-items:start}/* SIDEBAR */
+.sidebar{background:var(--card);backdrop-filter:blur(8px);border-radius:var(--radius);padding:28px;border:1px solid rgba(255,255,255,0.04)}
+.profile{display:flex;gap:18px;align-items:center}
+.avatar{width:98px;height:98px;border-radius:50%;overflow:hidden;border:3px solid rgba(212,175,55,0.16);box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.name{font-weight:800;font-size:20px;color:#fff}
+.title{font-size:13px;opacity:0.85;margin-top:6px}
+.meta{margin-top:14px;font-size:13px}
+.pill{display:inline-block;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg,rgba(212,175,55,0.12),rgba(212,175,55,0.06));color:var(--accent);font-weight:700;margin-top:10px}
+
+/* SKILLS */
+.section{margin-top:20px}
+.section h3{margin:0 0 12px 0;color:#fff}
+.skill{margin-bottom:12px}
+.skill .bar{height:10px;border-radius:999px;background:rgba(255,255,255,0.06);overflow:hidden}
+.skill .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),rgba(212,175,55,0.6));}
+.contact{display:grid;gap:8px;margin-top:12px}
+.contact a{display:flex;justify-content:space-between;padding:10px;border-radius:12px;background:var(--glass);text-decoration:none;color:var(--muted);font-weight:600}
+
+/* MAIN */
+.main{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:var(--radius);padding:28px;border:1px solid rgba(255,255,255,0.03);box-shadow: 0 10px 40px rgba(2,6,23,0.55)}
+.hero{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.headline{max-width:780px}
+.headline h1{margin:0;font-size:28px;color:#fff}
+.headline p{margin:12px 0 0 0;opacity:0.9;line-height:1.6}
+.actions{display:flex;gap:12px}
+.btn{padding:12px 16px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#ffd77a);color:#0b1220;font-weight:800;text-decoration:none;box-shadow:0 8px 30px rgba(212,175,55,0.09)}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-weight:700;padding:12px 14px;border-radius:12px}
+
+/* PROJECTS */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.card{padding:14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.03)}
+.proj-title{font-weight:700}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.tag{font-size:12px;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03)}
+
+/* TESTIMONIALS */
+.testi{display:flex;gap:12px;align-items:center}
+.quote{font-style:italic;opacity:0.95}
+
+/* FOOTER CONTACT */
+.contact-cta{display:flex;gap:12px;align-items:center;margin-top:22px}
+
+/* responsive */
+@media (max-width:920px){
+  .wrap{grid-template-columns:1fr;margin:0 auto;width:100%;}
+  .sidebar,.main{width:100%;padding:20px;}
+  .avatar{width:80px;height:80px;border-radius:50%;}
+  .hero{flex-direction:column}
+  .headline h1{font-size:22px;}
+  .grid{grid-template-columns:1fr}
+  .btn,.ghost{width:100%;text-align:center;}
+}
+  .hero{flex-direction:column}
+  .grid{grid-template-columns:1fr}
+}
+a:contains("درخواست جلسه رایگان") { display:inline-block; white-space:nowrap; }
+
+.container, .wrapper, .main { width:100% !important; height:100vh !important; overflow:auto !important; } </style>
+
+</head>
+<body>
+  <div class="wrap">
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="avatar">
+          <!-- جای عکس خودت: جایگزین کن: src="your-photo.jpg" -->
+          <img src="https://i.ibb.co/hFp7yw6J/IMG-20241116-001523-909.webp.jpg" alt="عکس پروفایل">
+        </div>
+        <div>
+          <div class="name">mahdizadmahmood</div>
+          <div class="title">طراح و توسعه‌دهنده وب — تجربهٔ کار با برندهای لوکس</div>
+          <div class="pill">Freelance • Senior</div>
+        </div>
+      </div><div class="meta section">
+    <div><strong>خلاصه:</strong></div>
+    <div style="margin-top:8px;opacity:0.9">من یک طراح و توسعه‌دهندهٔ وب هستم که روی پروژه‌های سطح بالا و برندینگ لوکس تمرکز دارم. تخصص در طراحی تجربهٔ کاربری، رابط کاربری چشم‌نواز و پیاده‌سازی سایت‌های واکنش‌گرا و پرسرعت.</div>
+  </div>
+
+  <div class="section">
+    <h3>مهارت‌ها</h3>
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between;font-size:13px"><span>طراحی UI/UX</span><span>90%</span></div>
+      <div class="bar" aria-hidden><div class="fill" style="width:95%"></div></div>
+    </div>
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between;font-size:13px"><span>HTML/CSS/JS</span><span>92%</span></div>
+      <div class="bar" aria-hidden><div class="fill" style="width:92%"></div></div>
+    </div>
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between;font-size:13px"><span>WordPress / Elementor</span><span>95%</span></div>
+      <div class="bar" aria-hidden><div class="fill" style="width:90%"></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>تماس</h3>
+    <div class="contact">
+      <a href="mailto:mzzad069@gmail.com">ایمیل<span>mzzad069@gmail.com</span></a>
+      <a href="tel:09962215435">تلفن<span>09962215435</span></a>
+      <a href="https://instagram.com/mahdi_zadmah" target="_blank">اینستاگرام<span>mahdi_zadmah@</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>زبان‌ها</h3>
+    <div>فارسی (مادری)، انگلیسی (حرفه‌ای)</div>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="hero">
+    <div class="headline">
+      <h1>طراحی وب لوکس — برندینگ، UI/UX و توسعهٔ سریع</h1>
+      <p>من پروژه‌هایی می‌سازم که هم چشمگیر باشند و هم نتیجه‌بخش. اگر دنبال افزایش تبدیل، تصویر برند لوکس و تجربهٔ دیجیتال حرفه‌ای هستید، همین حالا با من هماهنگ کنید.</p>
+
+      <div class="contact-cta">
+        <a class="btn" href="mailto:mzzad069@gmail.com">درخواست همکاری</a>
+        <a class="ghost" onclick="window.print()">دانلود PDF</a>
+      </div>
+    </div>
+    <div style="min-width:180px;text-align:left;">
+      <div style="background:linear-gradient(180deg, rgba(212,175,55,0.06), transparent);padding:14px;border-radius:12px;"> 
+        <div style="font-weight:800;color:#fff">تخصص های کلیدی</div>
+        <div style="margin-top:10px;line-height:1.6">• طراحی هویت بصری لوکس<br>• وبسایت‌های معرفی برند و فروشگاهی<br>• بهینه‌سازی سرعت و سئو پایه<br>• مدیریت پروژه و راه‌اندازی محصول</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="portfolio" class="section">
+    <h3>پروژه‌های منتخب</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="proj-title">فروشگاه لوکس - برند A</div>
+        <div style="opacity:0.9;margin-top:8px">طراحی صفحهٔ فرود، فروشگاه، و سیستم پرداخت. نتیجه: +62% تبدیل در سه ماه.</div>
+        <div class="tags"><span class="tag">WordPress</span><span class="tag">Shopify</span><span class="tag">UI</span></div>
+      </div>
+      <div class="card">
+        <div class="proj-title">سایت شرکتی - برند B</div>
+        <div style="opacity:0.9;margin-top:8px">پیاده‌سازی تجربۀ برند و سرعت لود زیر 1.5s.</div>
+        <div class="tags"><span class="tag">Performance</span><span class="tag">Design</span></div>
+      </div>
+      <div class="card">
+        <div class="proj-title">پنل مدیریت محصول</div>
+        <div style="opacity:0.9;margin-top:8px">رابط کاربری برای مدیریت محصولات و سفارشات با تجربهٔ کاربری ساده.</div>
+        <div class="tags"><span class="tag">Dashboard</span><span class="tag">React</span></div>
+      </div>
+      <div class="card">
+        <div class="proj-title">کمپین دیجیتال - برند C</div>
+        <div style="opacity:0.9;margin-top:8px">طراحی صفحات اختصاصی و افزایش تعامل کاربران.</div>
+        <div class="tags"><span class="tag">Campaign</span><span class="tag">Landing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>توصیه‌نامه‌ها</h3>
+    <div class="card testi">
+      <div style="flex:1">
+        <div style="font-weight:800">سارا رضایی — مدیر بازاریابی</div>
+        <div class="quote" style="margin-top:8px">«مهدی با دیدی تجاری پروژه را به سطحی رساند که فروش ما را به‌طور محسوس افزایش داد. همکاری با او لذت‌بخش و حرفه‌ای بود.»</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>خدمات و تعرفه‌ٔ پیشنهادی</h3>
+    <div class="grid">
+      <div class="card">
+        <div style="font-weight:800">طراحی و برندینگ</div>
+        <div style="margin-top:8px">هویت بصری، لوگو، راهنمای سبک برند.</div>
+        <div style="margin-top:10px;font-weight:700;color:var(--accent)">شروع از 8,000,000 تومان</div>
+      </div>
+      <div class="card">
+        <div style="font-weight:800">وبسایت شرکتی/فروشگاهی</div>
+        <div style="margin-top:8px">طراحی اختصاصی، توسعه، بهینه‌سازی سرعت و سئو پایه.</div>
+        <div style="margin-top:10px;font-weight:700;color:var(--accent)">شروع از 12,000,000 تومان</div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:12px">
+    <div>
+      <strong>آماده‌اید پروژه‌تان را شروع کنید؟</strong>
+      <div style="opacity:0.9;margin-top:6px">ایمیل: mzzad069@gmail.com — تلفن: 09962215435</div>
+    </div>
+   
+  </footer>
+   <div class="contact-cta">
+        <a class="btn" href="mailto:you@domain.com" style="display:block;width:100%;text-align:center;white-space:nowrap;">درخواست جلسه رایگان</a>
+    </div>
+
+</main>
+
+  </div> <!-- نکته: برای شخصی‌سازی: عکس پروفایل، متن‌ها، قیمت‌ها و لینک‌ها را عوض کنید. --> <section id="projects" class="projects">
+    <h2>نمونه‌کارها</h2>
+    <div class="project-item">
+      <h3>سایت شرکتی</h3>
+      <a href="https://m2katoni.shop" target="_blank">m2katoni.shop</a>
+    </div>
+    <div class="project-item">
+      <h3>سایت فروشگاهی</h3>
+      <a href="https://rosava.ir" target="_blank">rosava.ir</a>
+    </div>
+  </section>
+</body>
+</html>
